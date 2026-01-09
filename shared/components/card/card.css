@@ -1,0 +1,12 @@
+p {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+div {
+    background-color: blue;
+    padding: 10px;
+    border-radius: 30px;
+    width: 300px;
+    text-align: center;
+}
