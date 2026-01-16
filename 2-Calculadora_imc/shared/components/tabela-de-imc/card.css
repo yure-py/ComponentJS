@@ -1,0 +1,80 @@
+main > div {
+    /*margin: top right bottom left;*/
+    margin: 0 20px 0 20px;
+}
+
+.p-title {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+section p:not(.p-title) {
+    font-size: 0.95em;
+}
+
+main {
+    background-color: white;
+    padding: 10px;
+    border-radius: 30px;
+    width: 600px;
+    text-align: left;
+}
+
+.conteiner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+h2 {
+    /* Força este item a ter o tamanho total do pai */
+    /* Nota: width: 100% também funciona */
+    flex-basis: 100%;
+}
+
+.col-item {
+    flex: 1;
+}
+
+section > p:not(:first-child) {
+    margin: 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    /* O SEGREDO: Faz o formulário crescer dentro do .conteiner */
+    flex: 1;
+}
+
+input {
+    width: 100%;
+
+    /* IMPORTANTE: Faz o padding contar DENTRO da largura, não fora */
+    box-sizing: border-box;
+
+    /* Estética básica */
+    padding: 8px;
+}
+
+button {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    height: 35px;
+    background-color: #4e5ed4;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #3c4ab3;
+}
+
+button:active {
+    background-color: #2a358e;
+}

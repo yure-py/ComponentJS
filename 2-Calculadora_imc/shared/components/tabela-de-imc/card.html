@@ -1,0 +1,54 @@
+<link rel="stylesheet" href="card.css">
+
+<main>
+    <div class="conteiner">
+        <h2>
+            Calculadora de imc
+        </h2>
+        <section class="col-item">
+            <p class="p-title"><b>IMC</b></p>
+            <p>Menos do que 18.5</p>
+            <p>Entre 18.5 e 24.9</p>
+            <p>Entre 25 e 29.9</p>
+            <p>Entre 30 e 34.9</p>
+            <p>Entre 35 e 39.9</p>
+            <p>Mais do que 40</p>
+        </section>
+        <section class="col-item">
+            <p class="p-title"><b>Resultados</b></p>
+            <p>Abaixo do peso</p>
+            <p>Peso normal</p>
+            <p>Sobrepeso</p>
+            <p>Obesidade de grau 1</p>
+            <p>Obesidade de grau 2</p>
+            <p>Obesidade de grau 3</p>
+        </section>
+    </div>
+    <div class="conteiner">
+        <h2>Calcule seu IMC</h2>
+
+        <form action="/calcular-imc" method="post">
+            <label for="altura_input">Sua Altura: </label>
+            <input type="text"
+                   placeholder="Ex: 1.75"
+                   id="altura_input"
+                   data-mask="#.##"
+                   maxlength="4">
+
+            <label for="peso_input">Seu peso: </label>
+            <input type="text"
+                   placeholder="Ex. 72.2"
+                   id="peso_input"
+                   data-mask="###.##"
+                   maxlength="6">
+
+            <button type="submit" bind-click="enviarParaBackend">Calcular</button>
+        </form>
+
+        <div id="resultado-container" style="display: none; margin-top: 20px; flex-basis: 100%;">
+            <h3>Seu resultado:</h3>
+            <p id="resultado-imc"></p>
+        </div>
+
+    </div>
+</main>
